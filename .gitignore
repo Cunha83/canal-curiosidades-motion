@@ -1,0 +1,9 @@
+.venv/
+node_modules/
+.hyperframes/
+__pycache__/
+*.pyc
+*/out_smooth30.mp4
+*/audit/gate2_frames/
+*/audio/foley.wav
+*.tmp
