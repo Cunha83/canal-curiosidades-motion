@@ -69,3 +69,20 @@
 ### Gancho #10 — Psicologia / Percepção do Tempo *(Modelo: #6 RSA Animate + #7)*
 - **Título:** *"Por que o tempo passa mais rápido quando você envelhece?"* (`ep10-tempo`)
 - **Fecho (`s10`):** Manifesto impresso com borda dourada e pulso cronológico final → `CRIE DIAS NOVOS` / `OU OS ANOS VÃO SUMIR`.
+
+---
+
+## 4. Temporada 3 (EP11–EP20) — Expansão de Alta Retenção
+
+Todas as leis da Temporada 2 permanecem obrigatórias (`50–58` palavras em VO a `+6%`, zero cauda silenciosa com `1.0s–1.4s` de hold final múltiplo de `0.30s`, virada em 2ª pessoa `s09 -> s10`, mecânicas físicas alternadas em `s10`, portal circular 1:1 e rasgo pixel-exact atrasado).
+
+- **EP11 (`ep11-cafe`):** *O café não te dá energia — ele engana o seu cérebro* (`s10` Heavy Drop Placa Carmim: `CONTA ADIADA / O CANSAÇO VAI COBRAR COM JUROS`)
+- **EP12 (`ep12-gps`):** *Sem Einstein, o GPS do seu celular erraria 11 km por dia* (`s10` Sublinhado Duplo `Hand-Follow-Path`: `O TEMPO SE DOBRA / NO SEU BOLSO TODO DIA`)
+- **EP13 (`ep13-voz`):** *Por que você odeia ouvir a própria voz em um áudio?* (`s10` Dark Iris Squeeze: `É ASSIM QUE TODOS / OUVEM VOCÊ DE VERDADE`)
+- **EP14 (`ep14-supermercado`):** *Por que leite e pão ficam sempre no fundo do supermercado?* (`s10` Carimbo Nogueira: `MAPA PROJETADO / VOCÊ CAMINHOU NA ARMADILHA`)
+- **EP15 (`ep15-estrelas`):** *Quando você olha para as estrelas, está vendo fantasmas do passado* (`s10` Manifesto Borda Dourada: `VOCÊ OLHA O CÉU / E ASSISTE AO PASSADO`)
+- **EP16 (`ep16-microondas`):** *O micro-ondas não esquenta a comida de dentro para fora* (`s10` Heavy Drop Placa Carmim: `ATRITO INVISÍVEL / BILHÕES DE GIROS POR SEGUNDO`)
+- **EP17 (`ep17-inflacao`):** *Por que cem reais hoje compram uma fração do que compravam há 20 anos?* (`s10` Sublinhado Duplo `Hand-Follow-Path`: `DINHEIRO PARADO / DERRETE ENQUANTO VOCÊ DORME`)
+- **EP18 (`ep18-coracao`):** *Seu coração faz um trabalho que nenhuma máquina aguenta sem parar* (`s10` Dark Iris Squeeze: `TRÊS BILHÕES DE BATIDAS / PULSANDO EM VOCÊ AGORA`)
+- **EP19 (`ep19-vidro`):** *Como areia opaca vira o vidro transparente na palma da sua mão?* (`s10` Carimbo Nogueira: `AREIA CONGELADA / NA PALMA DA SUA MÃO`)
+- **EP20 (`ep20-atencao`):** *Você não está distraído por acidente — seu foco foi sequestrado* (`s10` Manifesto Borda Dourada: `SE É GRATUITO / O PREÇO É O SEU TEMPO`)
