@@ -86,3 +86,30 @@ Todas as leis da Temporada 2 permanecem obrigatórias (`50–58` palavras em VO 
 - **EP18 (`ep18-coracao`):** *Seu coração faz um trabalho que nenhuma máquina aguenta sem parar* (`s10` Dark Iris Squeeze: `TRÊS BILHÕES DE BATIDAS / PULSANDO EM VOCÊ AGORA`)
 - **EP19 (`ep19-vidro`):** *Como areia opaca vira o vidro transparente na palma da sua mão?* (`s10` Carimbo Nogueira: `AREIA CONGELADA / NA PALMA DA SUA MÃO`)
 - **EP20 (`ep20-atencao`):** *Você não está distraído por acidente — seu foco foi sequestrado* (`s10` Manifesto Borda Dourada: `SE É GRATUITO / O PREÇO É O SEU TEMPO`)
+
+---
+
+## 5. Temporada 4 (EP21–EP26) — Padrão Viral v2 (Pipeline Atualizado)
+
+A partir da Temporada 4, o pipeline `shared_tools/pipeline_builder.py` incorpora permanentemente 4 evoluções para maximizar retenção, comentários e variedade visual sem perder o DNA tátil:
+
+1. **Ilustrações Conceituais via Nano Banana (`image-generator`):**
+   - Cada episódio gera ativos conceituais/surreais exclusivos com **Nano Banana** (gravuras editoriais, metáforas visuais impossíveis de fotografar, objetos recortados e cenas macro) antes do Gate 1, substituindo fotos genéricas de acervo nos beats principais (`s01`, `s06`, `s08`).
+2. **Alternância Automática de Estilo (`Look A` vs `Look B`):**
+   - **`Look A` (`Editorial Archival CRT` — `10fps`, scanlines ~`5.38px`, aberração RGB):** temas digitais, neurociência contemporânea e física moderna (`EP22`, `EP24`, `EP26`).
+   - **`Look B` (`Vintage Parchment Scrapbook` — `12fps`, sépia quente, zero scanlines, vinheta pesada):** temas comportamentais de dinheiro, preços e hábitos cotidianos (`EP21`, `EP23`, `EP25`), aplicado nativamente via `style_grade.py --look B`.
+3. **Variação de Ordem de Cenas (`layout_variant`):**
+   - **`classic`:** ordem padrão `s01 → s02 → s03 → s04 → s05 → s06 → s07 → s08 → s09 → s10`.
+   - **`cold_hook`:** abre direto no gráfico/anomalia (`s02 → s01 → s03 → s04 → s05 → s06 → s07 → s08 → s09 → s10`), quebrando o padrão de recorte parado em `0.0s`.
+   - **`reverse_proof`:** abre no clímax visual macro (`s08 → s01 → s02 → s03 → s04 → s05 → s06 → s07 → s09 → s10`), preservando `s04→s05` (portal 1:1) e `s05→s06` (rasgo pixel-exact).
+4. **Fechamento com Pergunta / Loop de Comentários (`s10_cta`) + Correções Permanentes:**
+   - `s10` inclui chamada direta para comentário/debate no rodapé (`s10_cta`).
+   - `s05` usa carimbo `mix-blend-mode: multiply` transparente; `s02` inclui máscara suave no punho da mão; `s10 double_underline` usa `strokeDashoffset` direto no GSAP abaixo do card compacto.
+
+### Fila Temporada 4 (`EP21`–`EP26`)
+- **EP21 (`ep21-preco-nove`):** *Por que quase todo preço termina em ,99?* (**Look B**, `cold_hook`, `heavy_drop`)
+- **EP22 (`ep22-bocejo`):** *Por que você boceja só de ver alguém bocejando?* (**Look A**, `reverse_proof`, `double_underline`)
+- **EP23 (`ep23-sal-doce`):** *Por que uma pitada de sal deixa o chocolate mais doce?* (**Look B**, `classic`, `dark_iris`)
+- **EP24 (`ep24-notificacao`):** *Por que o ponto vermelho no celular te obriga a clicar?* (**Look A**, `cold_hook`, `stamp_verdict`)
+- **EP25 (`ep25-dinheiro-gratis`):** *Por que "GRÁTIS" faz você gastar mais do que desconto?* (**Look B**, `reverse_proof`, `gold_manifesto`)
+- **EP26 (`ep26-sonho-queda`):** *Por que você acorda caindo quando quase pegou no sono?* (**Look A**, `cold_hook`, `heavy_drop`)
