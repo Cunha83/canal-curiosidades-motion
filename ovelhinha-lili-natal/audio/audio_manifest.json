@@ -1,0 +1,122 @@
+{
+  "voice": "pt-BR-FranciscaNeural",
+  "version": "1.1",
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "Abertura",
+      "vo_file": "s01_vo.mp3",
+      "vo_duration": 26.728,
+      "pause_after": 3.0,
+      "scene_duration": 29.728
+    },
+    {
+      "id": "s02",
+      "name": "Maria e o anjo",
+      "vo_file": "s02_vo.mp3",
+      "vo_duration": 19.824,
+      "pause_after": 3.0,
+      "scene_duration": 22.824
+    },
+    {
+      "id": "s03",
+      "name": "Viagem para Belém",
+      "vo_file": "s03_vo.mp3",
+      "vo_duration": 28.048,
+      "pause_after": 3.0,
+      "scene_duration": 31.048
+    },
+    {
+      "id": "s04",
+      "name": "Sem lugar na hospedaria",
+      "vo_file": "s04_vo.mp3",
+      "vo_duration": 24.528,
+      "pause_after": 3.0,
+      "scene_duration": 27.528
+    },
+    {
+      "id": "s05",
+      "name": "Jesus na manjedoura",
+      "vo_file": "s05_vo.mp3",
+      "vo_duration": 24.528,
+      "pause_after": 3.25,
+      "scene_duration": 27.778
+    },
+    {
+      "id": "s06",
+      "name": "Anjo e pastores",
+      "vo_file": "s06_vo.mp3",
+      "vo_duration": 27.688,
+      "pause_after": 2.75,
+      "scene_duration": 30.438
+    },
+    {
+      "id": "s07",
+      "name": "Anjos cantando",
+      "vo_file": "s07_vo.mp3",
+      "vo_duration": 17.336,
+      "pause_after": 3.0,
+      "scene_duration": 20.336
+    },
+    {
+      "id": "s08",
+      "name": "Pastores visitam Jesus",
+      "vo_file": "s08_vo.mp3",
+      "vo_duration": 23.352,
+      "pause_after": 3.0,
+      "scene_duration": 26.352
+    },
+    {
+      "id": "s09",
+      "name": "Estrela e magos",
+      "vo_file": "s09_vo.mp3",
+      "vo_duration": 25.592,
+      "pause_after": 3.25,
+      "scene_duration": 28.842
+    },
+    {
+      "id": "s10",
+      "name": "Significado do Natal",
+      "vo_file": "s10_vo.mp3",
+      "vo_duration": 23.656,
+      "pause_after": 3.0,
+      "scene_duration": 26.656
+    },
+    {
+      "id": "s11",
+      "name": "Versículo",
+      "vo_file": "s11_vo.mp3",
+      "vo_duration": 18.488,
+      "pause_after": 3.25,
+      "scene_duration": 21.738
+    },
+    {
+      "id": "s12",
+      "name": "Oração e despedida",
+      "vo_file": "s12_vo.mp3",
+      "vo_duration": 38.712,
+      "pause_after": 3.75,
+      "scene_duration": 42.462
+    }
+  ],
+  "shorts": {
+    "short1": {
+      "rate": "+8%",
+      "s06_duration": 23.328,
+      "s07_duration": 14.712,
+      "gap": 0.35,
+      "tail": 0.8,
+      "total_duration": 39.19
+    },
+    "short2": {
+      "rate": "-6%",
+      "s05_duration": 23.652,
+      "tail": 1.2,
+      "total_duration": 24.852
+    }
+  },
+  "intro_pad": 3.0,
+  "long_total_duration": 338.73,
+  "music_file": "music_christmas_soft.wav",
+  "music_loop_duration": 65.455
+}

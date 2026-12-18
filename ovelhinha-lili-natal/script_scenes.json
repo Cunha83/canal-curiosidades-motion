@@ -1,0 +1,89 @@
+{
+  "title": "O Nascimento de Jesus — História de Natal para Crianças | Ovelhinha Ruth",
+  "scenes": [
+    {
+      "id": "s01",
+      "name": "Abertura",
+      "narration": "Olá, amiguinho! Olá, amiguinha! Eu sou a Ovelhinha Ruth. Hoje eu vou te contar a história mais bonita do Natal. É a história de um bebê muito, muito especial. Um bebê que nasceu numa noite cheia de estrelas. Quer ouvir comigo? Então senta bem pertinho... e vamos começar!",
+      "keyframes": ["s01.png"],
+      "pause_after": 3.5
+    },
+    {
+      "id": "s02",
+      "name": "Maria e o anjo",
+      "narration": "Há muito, muito tempo, numa cidadezinha chamada Nazaré, morava uma moça chamada Maria. Um dia, um anjo de Deus apareceu para ela e disse: 'Não tenha medo, Maria! Você vai ter um bebê, e ele vai se chamar Jesus. Ele é o Filho de Deus!'",
+      "keyframes": ["s02.png"],
+      "pause_after": 3.5
+    },
+    {
+      "id": "s03",
+      "name": "Viagem para Belém",
+      "narration": "Maria era noiva de José, um homem bom e trabalhador. Naqueles dias, o rei mandou que todas as pessoas viajassem para a cidade de suas famílias, para serem contadas. Então Maria e José pegaram a estrada rumo a Belém. Foi uma viagem longa, longa... por montanhas e vales. Maria ia sentadinha num burrinho, e José caminhava ao lado, cuidando dela.",
+      "keyframes": ["s03a.png", "s03b.png"],
+      "pause_after": 3.5
+    },
+    {
+      "id": "s04",
+      "name": "Sem lugar na hospedaria",
+      "narration": "Quando chegaram a Belém, a cidade estava cheia, cheia de gente! José bateu em muitas portas: 'Tem um quartinho para nós?' Mas todas as hospedarias estavam lotadas. Não havia lugar para eles dormirem. Então, um senhor bondoso mostrou um lugarzinho simples: um estábulo, onde ficavam os animaizinhos.",
+      "keyframes": ["s04a.png", "s04b.png"],
+      "pause_after": 3.5
+    },
+    {
+      "id": "s05",
+      "name": "Jesus na manjedoura",
+      "narration": "E foi ali, naquela noite especial, que o bebê Jesus nasceu! Maria envolveu o filhinho em paninhos bem macios e o deitou numa manjedoura, que é a caminha onde os animais comem. Não era um palácio... mas era o lugar mais importante do mundo naquela noite. Porque ali estava o Rei dos reis, dormindo tranquilo, cercado de amor.",
+      "keyframes": ["s05.png"],
+      "pause_after": 4.0
+    },
+    {
+      "id": "s06",
+      "name": "Anjo e pastores",
+      "narration": "Naquela mesma noite, nos campos perto de Belém, alguns pastores cuidavam de suas ovelhinhas. De repente... uma luz muito forte brilhou no céu! Era um anjo do Senhor! Os pastores ficaram com medo, mas o anjo disse: 'Não tenham medo! Eu trago uma notícia maravilhosa para todo o povo: hoje nasceu, em Belém, o Salvador, que é Cristo, o Senhor!'",
+      "keyframes": ["s06.png"],
+      "pause_after": 3.0
+    },
+    {
+      "id": "s07",
+      "name": "Anjos cantando",
+      "narration": "E de repente, o céu se encheu de anjos! Muitos, muitos anjos cantando juntos: 'Glória a Deus nas alturas, e paz na terra!' Que coral mais lindo! Os pastores ouviram aquela música do céu com o coração batendo forte.",
+      "keyframes": ["s07.png"],
+      "pause_after": 3.5
+    },
+    {
+      "id": "s08",
+      "name": "Pastores visitam Jesus",
+      "narration": "Os pastores correram para Belém, rapidinho, rapidinho! E encontraram tudo do jeitinho que o anjo tinha falado: Maria, José e o bebê deitado na manjedoura. Eles se ajoelharam, adoraram o menino Jesus e depois saíram contando para todo mundo a notícia maravilhosa. Todos ficaram admirados!",
+      "keyframes": ["s08.png"],
+      "pause_after": 3.5
+    },
+    {
+      "id": "s09",
+      "name": "Estrela e magos",
+      "narration": "Longe dali, em terras distantes, alguns homens sábios estudavam as estrelas. Eles viram uma estrela nova, muito brilhante, e entenderam: 'Um rei nasceu!' Então eles viajaram por muitos dias, seguindo a estrela, até chegar à casa onde estava o menino Jesus. Eles se ajoelharam diante dele e lhe deram presentes preciosos: ouro, incenso e mirra.",
+      "keyframes": ["s09a.png", "s09b.png"],
+      "pause_after": 4.0
+    },
+    {
+      "id": "s10",
+      "name": "Significado do Natal",
+      "narration": "Viu só, amiguinho? O Natal não é só sobre presentes e luzinhas. O Natal é o aniversário de Jesus! Deus nos deu o maior presente de todos: o seu Filho, que veio ao mundo por amor a mim e a você. Por isso, no Natal, a gente celebra, agradece e espalha amor por onde passa.",
+      "keyframes": ["s10.png"],
+      "pause_after": 3.5
+    },
+    {
+      "id": "s11",
+      "name": "Versículo",
+      "narration": "Vamos guardar no coração o versículo de hoje? Repete comigo: 'Hoje, na cidade de Davi, nasceu o Salvador, que é Cristo, o Senhor.' Muito bem! Esse versículo está na Bíblia, no livro de Lucas, capítulo dois, versículo onze.",
+      "keyframes": ["s11.png"],
+      "pause_after": 4.0
+    },
+    {
+      "id": "s12",
+      "name": "Oração e despedida",
+      "narration": "Agora vamos fechar os olhinhos e orar juntos? Querido Deus, obrigado por enviar Jesus para nos salvar. Obrigado pela minha família e pelo amor do Natal. Abençoa o meu soninho e o de todos os amiguinhos. Em nome de Jesus, amém! Feliz Natal, amiguinho! A Ruth te ama. Papai, mamãe, se inscrevam no canal e deixem o like para não perder a próxima historinha da Ruth! Até a próxima. Tchau, tchau!",
+      "keyframes": ["s12a.png", "s12b.png"],
+      "pause_after": 5.0
+    }
+  ]
+}
